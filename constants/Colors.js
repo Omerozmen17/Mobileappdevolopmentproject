@@ -12,7 +12,7 @@ const Colors = {
 
 // içerik kategorileri
 export const Categories = {
-  cok_zararli: { title: 'Dikkat Edilmeli', color: '#E53935' },
+  cok_zararli: { title: 'Çok Zararlı', color: '#E53935' },
   zararli: { title: 'Dikkat Edilmeli', color: '#FB8C00' },
   notr: { title: 'Nötr', color: '#9E9E9E' },
   yararli: { title: 'Yararlı', color: '#43A047' },
